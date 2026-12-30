@@ -9,7 +9,7 @@
 [![macOS](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](https://www.apple.com/macos/)
 [![Swift](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](https://swift.org)
 [![Universal](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-Universal-blue)](#系统要求)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/youzi-39NO1/G3800-Print-Studio)](https://github.com/youzi-39NO1/G3800-Print-Studio/releases)
 
 [下载](#安装) · [功能](#功能) · [使用说明](#使用说明) · [从源码构建](#从源码构建) · [常见问题](#常见问题)
@@ -184,4 +184,4 @@ Sources/
 
 ## 许可证
 
-[MIT](LICENSE)
+本项目以 [GNU General Public License v3.0](LICENSE) 授权。你可以自由使用、修改和再分发，但基于本项目修改后发布的版本也必须以 GPLv3 开源并保留原作者署名。
